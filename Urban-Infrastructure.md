@@ -20,18 +20,18 @@ The first data set we will work with is the voter registration data.
 
 The public facing voter list consists of the following fields
 
-Field| Description
------------------------
-AC+Part| Code for Assembly constituency and part number
-Section| Section number
-Serial| Serial number at given polling booth
-EPIC| Voter's Photo ID card number 
-Voter| Voter's Name
-Sex| Voters Gender
-Age| Voter's Age
-Relative| Name of the voters relative
-Relation| Relationship with the voter (Father, Mother, Husband etc.)
-House#| House number 
+Field | Description
+------|-----------------
+AC+Part | Code for Assembly constituency and part number
+Section | Section number
+Serial | Serial number at given polling booth
+EPIC | Voter's Photo ID card number 
+Voter | Voter's Name
+Sex | Voters Gender
+Age | Voter's Age
+Relative | Name of the voters relative
+Relation | Relationship with the voter (Father, Mother, Husband etc.)
+House# | House number 
 
 The results of basic analysis are available at
 
