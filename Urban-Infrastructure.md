@@ -4,9 +4,9 @@ In the past two decades Bangalore has seen tremendous growth. In order to ensure
 
 * Where do new migrants settle down?
 * Are all migrants equal?
-** Skilled vs unskilled
-** Educated vs illiterate
-** Well paid vs daily wage 
+ * Skilled vs unskilled
+ * Educated vs illiterate
+ * Well paid vs daily wage 
 * how does the difference in the type of migrants impact the needs of the locality?
 
 In this work we will look at the following needs of the migrants to the city.
