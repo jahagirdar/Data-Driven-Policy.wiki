@@ -25,3 +25,6 @@ So what are the questions that can be asked about the agricultural sector?
 * Are farmers moving away from certain crops?
 * Can we identify early indicators of crop failure and potential market price rise?
 * Where and when does a particular crop fetch the best price?
+* What species of plants are grown for a given crop(hybrid etc.) how has it changed over the years?
+* How long does it take for a new hybrid crop to swamp the market?
+* Can we have a delayed prediction model between rainfall and crop?
