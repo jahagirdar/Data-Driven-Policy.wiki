@@ -15,8 +15,8 @@ Papaya
 
 Market Center |	Arrivals |	Unit of Arrivals |	Origin	| Variety |	Minimum Price |	Maximum Price |	Modal Price |	Unit of Price |
 ---|---|---|---|---|---|---|---|---|
-Andhra Pradesh
+Andhra Pradesh |---|---|---|---|---|---|---|---|
 Koduru| 	NR	| Tonnes	| NR |	Papaya	| 600 |	650	| 625	| Rs/Quintal |
 Siddavatam |	NR |	Tonnes |	NR |	Papaya |	750 |	850 |	800 |	Rs/Quintal |
-Goa
+Goa |---|---|---|---|---|---|---|---|
 Mapusa |	1.2 |	Tonnes |	NR |	Papaya |	700 |	800 |	750 |	Rs/Quintal |
