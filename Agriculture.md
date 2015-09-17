@@ -1,7 +1,11 @@
-Agricultural sector consists of various part's. While an excellent predictive engine can be built based on the following data set's
+Agricultural sector consists of various part's. For local crop pattern an excellent predictive engine can be built based on the following data set's
 * Sale of seeds, fertilizers and pesticide
 * Soil fertility reports
 * Rainfall pattern
+
+For a global look we will have to sample data from datasets made available by other organisations e.g.
+
+* http://www.fao.org/statistics/en/ (UN food and agricultural organisation) 
 
 We do not have data on the first two and the third item cannot be processed in isolation.
 
