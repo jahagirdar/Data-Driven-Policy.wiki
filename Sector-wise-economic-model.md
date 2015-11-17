@@ -20,12 +20,28 @@ Assuming other components make the same amount then it comes to 141 Rs each
 So the gross earning of a retailer from selling 1 kg of sugar is Rs 1.4 of which 40p goes to packing and in the remaining Rs 1 he has to account for shop rent, salary to workers, expenses, interest on investment on commodities.
 
 Using standard economic theory and assuming returns should be proportional to the labour involved.
-* The shop keeper invests 12=14 hours of labour/day
+* The shop keeper invests 12-14 hours of labour/day
 * The wholesaler invests 8-10 hrs/day
 * The Trucker invests 8-10hrs/day
 * While in theory the farmer invests a year in growing the crop. the actual labor intensive activities are planting, weeding, applying fertilizer and pesticide, watering and harvesting. Which may come to a few months of labor.
 
 A complete model of all farm sector, transportation, and retail sector will help in understanding the impact of agricultural, fuel, transportation policy decisions on all components of the game.
+
+# Components that need to be modeled
+* Production
+ * Seeds, fertilizer,land, water, pesticide, labor.
+* Processing
+ * Factors for the given agricultural product
+* Transportation
+ * Farm to APMC/Factory
+ * APMC/Factory to Wholesaler
+ * Wholesaler to Retailer
+ * Retailer to customer
+* Warehousing
+ * @ Farm
+ * @ Factory
+ * @ Wholesaler
+ * @ Retailer
 
 # Modeling technique
 
