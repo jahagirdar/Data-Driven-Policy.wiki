@@ -29,7 +29,12 @@ A complete model of all farm sector, transportation, and retail sector will help
 
 # Components that need to be modeled
 * Production
- * Seeds, fertilizer,land, water, pesticide, labor.
+ * Seeds, fertilizer, land, water, pesticide, labor.
+* Environment
+ * Rainfall, Soil quality, heat, cold.
+* Economics
+ * Local and global
+* Policy
 * Processing
  * Factors for the given agricultural product
 * Transportation
