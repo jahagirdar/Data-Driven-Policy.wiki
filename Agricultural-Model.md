@@ -30,6 +30,7 @@ This limit assumes that the distance between farmer and buyer is negligible, In 
 While the upper bound is defined by what the customer can afford to pay, the lower bound will be defined by the least price the farmer can quote while making sufficient profit to maintain his lifestyle.
 
 Let use assume that The lifestyle of the farmer also maps to the same economic categories as above, we have small, medium and larger farmers classified according to their landholding, These 3 categories aspire for LIG, MIG and HIG status. We will assume that a 20% profit margin is sufficient for them to achieve this aspirational target failing which they will shift to other source of income. So the equation becomes
+
         cost+20% < sale price <food_budget *people/acre -suply chain cost
 
 # Sustainability analysis
