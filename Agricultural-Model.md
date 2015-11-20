@@ -34,12 +34,40 @@ If the above equations are not satisfied then that particular crop becomes unsus
 # Solution
 
 To ensure sustainability we will have to tweak one or more of the above parameters i.e.
+
 ## Increase
+
 * Food budget (consumer subsidy, direct cash transfer)
 * Person/Acre ( e.g. Better seeds -> better yield)
 * Price/ton (Direct cash transfer to farmer e.g. crop bonus)
 * Probability of good yield ( resistant seeds, irrigation, technology transfer etc.)
+
 ## Decrease
+
 * Supply chain cost (less middle men, local distribution etc.)
 * Input cost (Input subsidy,low cost(organic?) farming techniques)
 * Labor cost (??)
+
+# Open Economy
+
+If we now open up our economic model to include the entire globe we will have different values for each of the above parameter for each country. So some countries will do better while others will not.
+A second factor which comes into play is the scale of operation. In all this we assume that the farmer does better than the EWS category (assume that he falls in the middle class category) A farmer with a small land holding will have to aspire for higher profit margin to maintain his status while a farmer with a large land holding can maintain the same status with a lower profit margin.
+
+# Dataset
+
+To model the above system we will require the following datasets
+
+For <Each state, For rural, semi-urban and urban sectors, For each income group>
+* The number of people in each income group.
+* The household expenditure for each income group
+* The crop consumed by each group along with quantity
+
+For each state
+* Number of small, medium and large farmers
+* Yield for each crop(This can vary on village/district level)(min,max,typical)
+* Area under cultivation for each crop.
+* Labor cost
+* Cost of inputs to agriculture
+* Supply chain cost.
+
+To make the model fit an open economy we will require similar data for other major agricultural economies.
