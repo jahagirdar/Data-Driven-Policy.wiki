@@ -9,19 +9,28 @@ The citizens of India can be classified as
 * EWS (Economically weaker section)
 * LIG (Low income Group)
 * LMC ( Lower middle class)
-* MC (Middle class)
+* MIG (Middle class)
 * UMC (Upper middle class)
-* UC (Upper class)
+* HIG (High Income Group)
 
 The next step would be to get the amount spent by each section on food, clothing, housing, transport, entertainment, healthcare etc.
 
 After chalking out minimal per capita nutritional requirement, we will have to classify the food sources into poor mans food and rich mans food, measure the amount of food required to meet the nutritional requirements.
+
+# Upper bound analysis
 
 In the absence of any type of welfare scheme, A farmer growing poor mans food cannot charge more than what the EWS sector assigns for its food needs i.e. food_budget* ((Kg/acre)/(Kg/person)) = food_budget * person/acre is the upper limit on farmers income.
 
 This limit assumes that the distance between farmer and buyer is negligible, In a real world case the goods have to be transported to the buyer and we will have additional costs related to transportation, warehousing, distribution etc. These costs will reduce the farmer income from its theoretical max.
 
     (food_budget * person/acre) - supply chain cost --EQ1
+
+# Lower bound analysis
+
+While the upper bound is defined by what the customer can afford to pay, the lower bound will be defined by the least price the farmer can quote while making sufficient profit to maintain his lifestyle.
+
+Let use assume that The lifestyle of the farmer also maps to the same economic categories as above, we have small, medium and larger farmers classified according to their landholding, These 3 categories aspire for LIG, MIG and HIG status. We will assume that a 20% profit margin is sufficient for them to achieve this aspirational target failing which they will shift to other source of income. So the equation becomes
+        cost+20% < sale price <food_budget *people/acre -suply chain cost
 
 # Sustainability analysis
 
