@@ -19,7 +19,13 @@ After chalking out minimal per capita nutritional requirement, we will have to c
 
 # Upper bound analysis
 
-In the absence of any type of welfare scheme, A farmer growing poor mans food cannot charge more than what the EWS sector assigns for its food needs i.e. food_budget* ((Kg/acre)/(Kg/person)) = food_budget * person/acre is the upper limit on farmers income.
+In the absence of any type of welfare scheme, A farmer growing poor mans food cannot charge more than what the EWS sector assigns for its food needs i.e. 
+```
+payment capacity * yield/needs per person
+= food_budget* ((Kg/acre)/(Kg/person)) 
+= food_budget * person/acre
+```
+ is the upper limit on farmers income.
 
 This limit assumes that the distance between farmer and buyer is negligible, In a real world case the goods have to be transported to the buyer and we will have additional costs related to transportation, warehousing, distribution etc. These costs will reduce the farmer income from its theoretical max.
 
