@@ -73,7 +73,7 @@ A second factor which comes into play is the scale of operation. In all this we 
 
 To model the above system we will require the following datasets
 
-For <Each state, For rural, semi-urban and urban sectors, For each income group>
+For {Each state, For rural, semi-urban and urban sectors, For each income group}
 * The number of people in each income group.
 * The household expenditure for each income group
 * The crop consumed by each group along with quantity
