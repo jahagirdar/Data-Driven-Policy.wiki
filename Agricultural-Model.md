@@ -87,3 +87,11 @@ For each state
 * Supply chain cost.
 
 To make the model fit an open economy we will require similar data for other major agricultural economies.
+
+NSSO has the household consumption data at http://164.100.34.62/index.php/catalog/CEXP
+Going through nss_rep_555.pdf at that site, we see 45-50% of the income is spend on food.
+Gross expenditure data per person is 
+fractiles (Rs.) of the distribution of persons by MPCE*
+
+State |P5| P10| P20| P30| P40 |P50 |P60| P70| P80| P90| P95|
+Karnataka| 769 |850 |978 |1113 |1202 |1320 |1462| 1591| 1839| 2459 |3072|
